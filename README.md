@@ -1,72 +1,24 @@
-# Hi, I'm Jackline 
+<h1 align="center">Jackline Kemunto Isaaka</h1>
+<p align="center">Software Engineering student building Android and web apps</p>
 
-### Software Engineering Student 
+<h2>Toolbox</h2>
 
-I'm a final-year **BSc Software Engineering student at United States International University–Africa (USIU-Africa)** 
+<h3 align="center">Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,py,js,html,css" alt="Java, Python, JavaScript, HTML, CSS">
+</p>
 
-I'm passionate about building practical software solutions that address real-world problems, particularly in financial technology, mobile applications and digital innovation.
+<h3 align="center">Frontend &amp; Mobile</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,vite,androidstudio" alt="React, Vite, Android Studio">
+</p>
 
-I enjoy learning new technologies, developing applications and continuously improving my software engineering skills.
+<h3 align="center">Backend &amp; Data</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,sqlite,mysql,firebase" alt="Node.js, Express, Flask, SQLite, MySQL, Firebase">
+</p>
 
-### Technical Skills
-
-**Programming Languages**
-- Java
-- Python
-- JavaScript
-- SQL
-
-**Mobile Development**
-- Android Development
-- React Native
-- Expo
-
-**Web Development**
-- HTML
-- CSS
-- JavaScript
-
-**Databases and Backend**
-- Firebase Authentication
-- Cloud Firestore
-- SQL Databases
-
-**Tools**
-- Git and GitHub
-- Android Studio
-- Visual Studio Code
-- Jupyter Notebook
-
-### Featured Projects
-
-**1. SmartWallet – AI-Powered Personal Finance Manager**
-
-An Android application designed to help users manage their personal finances through income and expense tracking, transaction categorisation and M-Pesa SMS transaction detection.
-
-Technologies: Java, Firebase, Android Studio, MPAndroidChart.
-
-[View Repository](https://github.com/JKisaaka/SmartWallet)
-
-### Currently Learning
-
-- Artificial Intelligence and Machine Learning
-- Backend Development and REST APIs
-- Advanced Software Engineering Practices
-- Data Analysis with Python
-
-### Career Interests
-
-- Software Engineering
-- Android Application Development
-- ICT and Software Systems
-- Artificial Intelligence
-- FinTech
-
-###  Let's Connect
-
-- **GitHub:** [@JKisaaka](https://github.com/JKisaaka)
-- **LinkedIn:** [Jackline Kemunto](https://www.linkedin.com/in/jackline-kemunto/)
-
-I'm always interested in learning, collaborating on meaningful projects and exploring opportunities to grow as a software engineer.
-
-**Building, learning and improving one project at a time.** 🚀
+<h3 align="center">Tools</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,opencv" alt="Git, GitHub, VS Code, OpenCV">
+</p>

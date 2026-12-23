@@ -1,6 +1,15 @@
 <h1 align="center">Jackline Kemunto Isaaka</h1>
 <p align="center">Software Engineering student building Android and web apps</p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn">
+  </a>
+  <a href="https://github.com/JKisaaka?tab=repositories">
+    <img src="https://img.shields.io/badge/Projects-View-0D1117?style=for-the-badge" alt="My projects">
+  </a>
+</p>
+
 <h2>Toolbox</h2>
 
 <h3 align="center">Languages</h3>

@@ -22,3 +22,14 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,opencv" alt="Git, GitHub, VS Code, OpenCV">
 </p>
+
+<h2>GitHub Pulse</h2>
+
+<p align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JKisaaka&theme=tokyonight" alt="GitHub stats">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JKisaaka&theme=tokyonight" alt="Top languages by repo">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=JKisaaka&theme=tokyonight" alt="Contribution streak">
+</p>
